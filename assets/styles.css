@@ -5,18 +5,18 @@
    ============================================================ */
 
 :root{
-  /* PALETA — jasna, architektoniczna, chłodna */
-  --paper:#FBF7F4;          /* główne tło */
-  --paper-2:#F1E7E4;        /* sekcje alternatywne (chłodny jasny szary) */
-  --paper-3:#F1E7E4;        /* delikatne wypełnienia */
-  --ink:#2A2126;            /* tekst główny — chłodny grafit */
-  --ink-soft:#574550;       /* nagłówki drugorzędne */
-  --muted:#94888C;          /* tekst poboczny */
-  --line:rgba(42,33,38,.12);/* hairline */
-  --accent:#A85A6B;         /* stonowany petrol-slate — jedyny akcent */
-  --accent-d:#8A4456;
-  --accent-soft:rgba(168,90,107,.10);
-  --dark:#2A2126;           /* sekcje ciemne (stopka/CTA) */
+  /* PALETA — czerń + złoto (jak na FB salonu) */
+  --paper:#FAF7F1;          /* główne tło — ciepła kość słoniowa */
+  --paper-2:#F2ECE1;        /* sekcje alternatywne */
+  --paper-3:#F2ECE1;        /* delikatne wypełnienia */
+  --ink:#16130E;            /* tekst główny — głęboka czerń */
+  --ink-soft:#3A332A;       /* nagłówki drugorzędne */
+  --muted:#8C8276;          /* tekst poboczny */
+  --line:rgba(22,19,14,.12);/* hairline */
+  --accent:#BC9242;         /* złoto — jedyny akcent */
+  --accent-d:#856526;       /* ciemniejsze złoto (tekst na białym przechodzi) */
+  --accent-soft:rgba(188,146,66,.10);
+  --dark:#141210;           /* sekcje ciemne (stopka/CTA) — czerń */
 
   /* ODSTĘPY — skala 4/8 */
   --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:24px;
