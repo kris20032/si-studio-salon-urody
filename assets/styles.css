@@ -5,30 +5,30 @@
    ============================================================ */
 
 :root{
-  /* PALETA — czerń + złoto (jak na FB salonu) */
-  --paper:#FAF7F1;          /* główne tło — ciepła kość słoniowa */
-  --paper-2:#F2ECE1;        /* sekcje alternatywne */
-  --paper-3:#F2ECE1;        /* delikatne wypełnienia */
-  --ink:#16130E;            /* tekst główny — głęboka czerń */
-  --ink-soft:#3A332A;       /* nagłówki drugorzędne */
-  --muted:#8C8276;          /* tekst poboczny */
-  --line:rgba(22,19,14,.12);/* hairline */
-  --accent:#BC9242;         /* złoto — jedyny akcent */
-  --accent-d:#856526;       /* ciemniejsze złoto (tekst na białym przechodzi) */
-  --accent-soft:rgba(188,146,66,.10);
-  --dark:#141210;           /* sekcje ciemne (stopka/CTA) — czerń */
+  /* PALETA — ciemny grafit + złoto (black & gold, jak na FB salonu) */
+  --paper:#131418;          /* główne tło — głęboki grafit */
+  --paper-2:#191A1F;        /* sekcje alternatywne — grafit lekko podniesiony */
+  --paper-3:#1F2027;        /* panele / wypełnienia (formularz, karty) */
+  --ink:#ECE8E0;            /* tekst główny — ciepła biel */
+  --ink-soft:#C7C2B7;       /* nagłówki drugorzędne / jaśniejszy tekst */
+  --muted:#98938A;          /* tekst poboczny */
+  --line:rgba(255,255,255,.10);/* hairline na ciemnym */
+  --accent:#C8A24E;         /* złoto — główny akcent */
+  --accent-d:#9C7A34;       /* głębsze złoto (gradienty / stany) */
+  --accent-soft:rgba(200,162,78,.12);
+  --dark:#0D0E11;           /* sekcje najciemniejsze (stopka / CTA / strip) */
 
   /* ODSTĘPY — skala 4/8 */
   --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:24px;
   --space-6:32px; --space-7:48px; --space-8:64px; --space-9:96px; --space-10:128px;
 
   /* TYPOGRAFIA — fluid clamp() */
-  --text-sm:clamp(.82rem,.8rem+.1vw,.9rem);
-  --text-base:clamp(1rem,.97rem+.15vw,1.1rem);
-  --text-lg:clamp(1.12rem,1.05rem+.3vw,1.3rem);
-  --text-h3:clamp(1.2rem,1.1rem+.5vw,1.5rem);
-  --text-h2:clamp(1.9rem,1.5rem+1.9vw,2.8rem);
-  --text-h1:clamp(2.6rem,1.9rem+3.6vw,4.6rem);
+  --text-sm:clamp(.82rem,.8rem + .1vw,.9rem);
+  --text-base:clamp(1rem,.97rem + .15vw,1.1rem);
+  --text-lg:clamp(1.12rem,1.05rem + .3vw,1.3rem);
+  --text-h3:clamp(1.2rem,1.1rem + .5vw,1.5rem);
+  --text-h2:clamp(1.9rem,1.5rem + 1.9vw,2.8rem);
+  --text-h1:clamp(2.6rem,1.9rem + 3.6vw,4.6rem);
 
   /* PROMIENIE — architektoniczne, raczej ostre */
   --r-sm:3px; --r-md:6px; --r-lg:10px;
@@ -37,9 +37,9 @@
   --ease:cubic-bezier(.25,.46,.45,.94); --dur:.24s;
 
   /* CIENIE — miękkie, warstwowe */
-  --sh-sm:0 1px 2px rgba(16,24,32,.04), 0 2px 8px rgba(16,24,32,.05);
-  --sh-md:0 2px 6px rgba(16,24,32,.05), 0 12px 28px -8px rgba(16,24,32,.12);
-  --sh-lg:0 6px 14px rgba(16,24,32,.07), 0 26px 56px -18px rgba(16,24,32,.22);
+  --sh-sm:0 1px 2px rgba(0,0,0,.35), 0 2px 8px rgba(0,0,0,.3);
+  --sh-md:0 4px 12px rgba(0,0,0,.4), 0 16px 34px -12px rgba(0,0,0,.6);
+  --sh-lg:0 10px 24px rgba(0,0,0,.45), 0 36px 80px -24px rgba(0,0,0,.78);
 
   --hairline:1px solid var(--line);
 
@@ -153,7 +153,7 @@ p{max-width:65ch}
 .hero-cine .hero-copy{max-width:660px}
 .hero-cine .eyebrow{color:#fff;margin-bottom:var(--space-5)}
 .hero-cine .eyebrow::before{background:#fff}
-.hero-cine h1{color:#fff;margin-bottom:var(--space-5);font-size:clamp(2.9rem,2rem+4.4vw,5.2rem)}
+.hero-cine h1{color:#fff;margin-bottom:var(--space-5);font-size:clamp(2.9rem,2rem + 4.4vw,5.2rem)}
 .hero-cine .lead{color:rgba(255,255,255,.92);max-width:48ch;margin-bottom:var(--space-7)}
 .hero-cine .hero-actions{display:flex;flex-wrap:wrap;gap:var(--space-4)}
 @media(max-width:680px){
@@ -175,7 +175,7 @@ p{max-width:65ch}
 /* ---------- STRIP (pasek skrótów / liczby) ---------- */
 .strip{background:var(--dark);color:#fff}
 .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-6);padding-block:var(--space-8)}
-.strip .item .k{font-family:var(--font-display);font-size:clamp(1.6rem,1.2rem+1.4vw,2.4rem);font-weight:800;letter-spacing:-.02em;color:#fff}
+.strip .item .k{font-family:var(--font-display);font-size:clamp(1.6rem,1.2rem + 1.4vw,2.4rem);font-weight:800;letter-spacing:-.02em;color:#fff}
 .strip .item .v{font-size:var(--text-sm);color:rgba(255,255,255,.66);margin-top:var(--space-2);line-height:1.45}
 .strip .item{border-left:2px solid var(--accent);padding-left:var(--space-5)}
 
@@ -253,7 +253,7 @@ p{max-width:65ch}
 .trust{background:var(--paper-2)}
 .trust-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--space-5);margin-top:var(--space-7)}
 .trust-card{background:#fff;border-radius:var(--r-md);padding:var(--space-7) var(--space-6);box-shadow:var(--sh-sm);border-top:3px solid var(--accent)}
-.trust-card .big{font-family:var(--font-display);font-size:clamp(1.8rem,1.3rem+1.6vw,2.6rem);font-weight:800;letter-spacing:-.02em;color:var(--ink);line-height:1}
+.trust-card .big{font-family:var(--font-display);font-size:clamp(1.8rem,1.3rem + 1.6vw,2.6rem);font-weight:800;letter-spacing:-.02em;color:var(--ink);line-height:1}
 .trust-card h3{font-size:1.12rem;margin:var(--space-3) 0 var(--space-2)}
 .trust-card p{color:var(--muted);font-size:var(--text-base);line-height:1.55}
 
@@ -386,7 +386,7 @@ section{padding-block:clamp(64px,8vw,128px)}
 /* 6) MANIFESTO — pełnoekranowy cytat-bohater (zastępuje generyczne „Dlaczego my") */
 .manifesto{background:var(--paper-2);text-align:center}
 .manifesto .wrap{max-width:60rem}
-.manifesto p{font-family:var(--font-display);font-style:italic;font-size:clamp(1.6rem,1rem+2.4vw,2.8rem);line-height:1.32;color:var(--ink-soft);margin-inline:auto;max-width:26ch;position:relative;padding-top:var(--space-8)}
+.manifesto p{font-family:var(--font-display);font-style:italic;font-size:clamp(1.6rem,1rem + 2.4vw,2.8rem);line-height:1.32;color:var(--ink-soft);margin-inline:auto;max-width:26ch;position:relative;padding-top:var(--space-8)}
 .manifesto p::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:54px;height:1px;background:var(--accent)}
 .manifesto p span{color:var(--accent);font-style:italic}
 
@@ -478,7 +478,7 @@ section{padding-block:clamp(74px,10vh,124px)}   /* nieco więcej oddechu niż re
 .hero-spa .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
 .hs-copy{max-width:46ch}
 .hs-claim{font-family:var(--font-display);font-weight:500;line-height:1.06;letter-spacing:-.005em;
-  font-size:clamp(2.3rem,1.7rem+3vw,3.9rem);color:var(--ink);margin:var(--space-4) 0 var(--space-5)}
+  font-size:clamp(2.3rem,1.7rem + 3vw,3.9rem);color:var(--ink);margin:var(--space-4) 0 var(--space-5)}
 .hs-lead{color:var(--ink-soft);font-size:var(--text-lg);line-height:1.6;max-width:44ch;margin-bottom:var(--space-7)}
 .hs-cta{border-radius:999px}
 .hs-rating{margin-top:var(--space-5);color:var(--ink-soft);font-weight:600;letter-spacing:.01em;font-size:var(--text-sm)}
@@ -593,3 +593,92 @@ img[src$="/g12.jpg"]{object-position:58% 52%}
 [style*="g12.jpg"]{background-position:58% 52%}
 img[src$="/g14.jpg"]{object-position:33% 50%}
 [style*="g14.jpg"]{background-position:33% 50%}
+
+/* ============================================================
+   DARK GRAPHITE + GOLD — motyw premium (black & gold, jak na FB salonu).
+   Doklejane NA SAM WIERZCH: wygrywa kaskadę nad base/premium/wellness.
+   Paleta ciemna siedzi w :root; tu łatam twarde jasne kolory i dogrywam złoto.
+   ============================================================ */
+
+/* --- Globalne wykończenie --- */
+::selection{background:var(--accent);color:#14151a}
+body{background:var(--paper);color:var(--ink)}
+/* subtelna złota poświata u góry (atmosfera premium, nie rozprasza) */
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:60vh;z-index:-1;pointer-events:none;
+  background:radial-gradient(120% 80% at 50% -10%,rgba(200,162,78,.10),transparent 62%)}
+
+/* --- LOGO: lekko zaokrąglone, żeby grafitowy kafel czytał się jak emblemat --- */
+.brand-logo{border-radius:9px}
+
+/* --- EYEBROW z powrotem w złocie (na ciemnym tle złoto ma świetny kontrast) --- */
+.eyebrow{color:var(--accent)}
+.eyebrow::before{background:var(--accent)}
+
+/* --- PRZYCISKI: złoty fill z ciemnym tekstem = sygnatura black & gold --- */
+.btn-accent,.btn-light{
+  background:linear-gradient(135deg,#E4C889,var(--accent) 55%,#B98F3E);
+  color:#141519;border-color:transparent;
+  box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 10px 26px -12px rgba(200,162,78,.5)}
+.btn-accent:hover,.btn-light:hover{
+  background:linear-gradient(135deg,#EED7A0,#D3AC5C 55%,#C49A46);
+  color:#141519;transform:translateY(-2px);
+  box-shadow:0 1px 0 rgba(255,255,255,.3) inset,0 16px 34px -12px rgba(200,162,78,.62)}
+.btn-ghost{color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+/* nav-owy przycisk (silnik wellness robi go złoto/ciemno — dogrywam gradient) */
+.nav .nav-links a.btn-accent{background:linear-gradient(135deg,#E4C889,var(--accent) 55%,#B98F3E);color:#141519;border-color:transparent}
+.nav .nav-links a.btn-accent:hover{filter:brightness(1.06)}
+
+/* --- NAV na ciemnym: szkło grafitowe + cienka złota linia po scrollu --- */
+.nav.nav-solid{background:color-mix(in srgb,var(--paper) 90%,transparent);border-bottom:1px solid rgba(200,162,78,.16);box-shadow:0 14px 34px -26px #000}
+.nav .brand .sub{color:var(--accent)}
+.nav .nav-links a:not(.btn-accent)::after{background:var(--accent)}
+
+/* --- HERO: metaliczny złoty nagłówek + subtelniejsze passe-partout --- */
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .hs-claim{
+    background:linear-gradient(180deg,#F0DCAC 0%,#D8B978 42%,#C29646 100%);
+    -webkit-background-clip:text;background-clip:text;
+    color:transparent;-webkit-text-fill-color:transparent}
+}
+.hs-fig::after{border-color:rgba(200,162,78,.28)}
+.hs-fig{box-shadow:0 40px 90px -30px rgba(0,0,0,.82),0 0 0 1px rgba(200,162,78,.14)}
+
+/* --- FORMULARZ / PANELE na ciemnym --- */
+.form{background:var(--paper-2);border:1px solid var(--line);box-shadow:none}
+.form input,.form textarea{background:var(--paper-3);color:var(--ink);border-color:var(--line)}
+.form input::placeholder,.form textarea::placeholder{color:var(--muted)}
+.form input:focus,.form textarea:focus{background:var(--paper-3);border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+
+/* --- KARTY / KAFLE: złota krawędź przy hover --- */
+.doc{background:var(--paper-2);border-color:var(--line)}
+.svc:hover,.trust-card:hover,.doc:hover{border-color:rgba(200,162,78,.4)}
+.tile,.gallery-masonry .m-tile{border-color:var(--line)}
+/* podpis w galerii masonry: mała linia w osobnym wierszu (było sklejone) */
+.gallery-masonry .m-tile .cap{font-weight:600;letter-spacing:.01em;background:linear-gradient(0deg,rgba(0,0,0,.72),transparent)}
+.gallery-masonry .m-tile .cap small{display:block;font-weight:400;opacity:.82;letter-spacing:.04em;text-transform:uppercase;font-size:.66rem;margin-top:3px}
+.trust-card{border-top-color:var(--accent)}
+
+/* --- CENNIK / RYTUAŁ: złote hairline'y --- */
+.cennik-row,.ryt-row{border-top-color:rgba(200,162,78,.16)}
+.cennik-row:last-child,.ryt-row:last-child{border-bottom-color:rgba(200,162,78,.16)}
+.menu-cat{border-top-color:var(--accent)}
+
+/* --- CTA / STOPKA (najciemniejszy panel): złota poświata + ramka --- */
+.cta::before{background:radial-gradient(circle,rgba(200,162,78,.22),transparent 70%)}
+.cta{border-top:1px solid rgba(200,162,78,.14)}
+footer{border-top:1px solid rgba(255,255,255,.08)}
+
+/* --- STICKY (mobile): złoty przycisk rezerwacji --- */
+.sticky-reserve{background:var(--dark)}
+.sticky-reserve .sr-book{background:linear-gradient(135deg,#E4C889,var(--accent) 55%,#B98F3E);color:#141519}
+.sticky-reserve .sr-call{background:var(--paper-2);color:var(--ink);border-left:1px solid var(--line)}
+
+/* --- MAPA: tryb ciemny (dopasowanie do grafitu) --- */
+.map{filter:invert(90%) hue-rotate(180deg) brightness(.92) contrast(.95) grayscale(.15);border:1px solid var(--line)}
+
+/* --- STRIP liczb (gdy użyty): złoty akcent --- */
+.strip .item{border-left-color:var(--accent)}
+
+/* --- VOUCHER band: subtelny złoty tint na grafitcie --- */
+.voucher{background:color-mix(in srgb,var(--accent) 8%,var(--paper-2));border-block:1px solid rgba(200,162,78,.14)}
